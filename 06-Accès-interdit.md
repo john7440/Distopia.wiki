@@ -2,11 +2,11 @@
 
 Alice est connectée. Pourquoi ne peut-elle pas modifier le programme ?
 
-![Accès interdit — L’authentification et les autorisations](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/06.webp)
+[![Accès interdit — L’authentification et les autorisations](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/06.webp)](https://john7440.github.io/Distopia/acces-interdit.html)
 
-[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/acces-interdit.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/acces-interdit.html)
+[**▶ Ouvrir le lecteur interactif**](https://john7440.github.io/Distopia/acces-interdit.html) · [Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/acces-interdit.mp4)
 
-Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
+Cliquez sur l’animation pour ouvrir le lecteur. Utilisez les flèches pour passer d’une scène à l’autre
 
 ### L’authentification et les autorisations
 
