@@ -4,7 +4,9 @@ Comment une affiche devient-elle une semaine de séances ?
 
 ![De l’affiche à la séance — L’import TMDB et la programmation](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/02.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/de-laffiche-a-la-seance.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/de-laffiche-a-la-seance.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/de-laffiche-a-la-seance.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/de-laffiche-a-la-seance.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### L’import TMDB et la programmation
 

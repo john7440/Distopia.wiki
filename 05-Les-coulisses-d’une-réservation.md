@@ -4,7 +4,9 @@ Que se passe-t-il entre le clic sur « Réserver » et l’apparition du billet 
 
 ![Les coulisses d’une réservation — L’architecture MVC multicouche](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/05.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/les-coulisses-dune-reservation.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/les-coulisses-dune-reservation.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/les-coulisses-dune-reservation.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/les-coulisses-dune-reservation.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### L’architecture MVC multicouche
 

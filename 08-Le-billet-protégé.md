@@ -4,7 +4,9 @@ Un administrateur peut-il changer l’heure d’une séance après la vente du p
 
 ![Le billet protégé — Les règles d’intégrité métier](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/08.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/le-billet-protege.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/le-billet-protege.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/le-billet-protege.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/le-billet-protege.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### Les règles d’intégrité métier
 

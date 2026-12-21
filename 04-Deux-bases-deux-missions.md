@@ -4,7 +4,9 @@ Que devient une réservation si le journal des imports est indisponible ?
 
 ![Deux bases, deux missions — MariaDB et MongoDB](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/04.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/deux-bases-deux-missions.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/deux-bases-deux-missions.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/deux-bases-deux-missions.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/deux-bases-deux-missions.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### MariaDB et MongoDB
 

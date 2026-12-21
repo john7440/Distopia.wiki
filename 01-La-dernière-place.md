@@ -4,7 +4,9 @@ Deux personnes cliquent au même instant. Qui obtient le dernier fauteuil ?
 
 ![La dernière place — Le verrou pessimiste](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/01.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/verrou-pessimiste.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/verrou-pessimiste.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/verrou-pessimiste.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/verrou-pessimiste.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### Le verrou pessimiste
 

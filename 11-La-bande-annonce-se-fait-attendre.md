@@ -4,7 +4,9 @@ YouTube reçoit-il une requête dès l’ouverture de la fiche du film ?
 
 ![La bande-annonce se fait attendre — Le chargement à la demande](https://raw.githubusercontent.com/wiki/john7440/Distopia/media/11.webp)
 
-[▶ Vidéo Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/la-bande-annonce-se-fait-attendre.mp4) · [Télécharger la version interactive](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/la-bande-annonce-se-fait-attendre.html)
+[Télécharger le MP4 Full HD](https://raw.githubusercontent.com/john7440/Distopia/main/docs/09-Infographies/la-bande-annonce-se-fait-attendre.mp4) · [Fichier HTML interactif](https://github.com/john7440/Distopia/raw/refs/heads/main/docs/09-Infographies/la-bande-annonce-se-fait-attendre.html)
+
+Pour avancer scène par scène, faites un clic droit sur **Fichier HTML interactif**, choisissez **Enregistrer le lien sous…** et ouvrez le fichier `.html` dans votre navigateur
 
 ### Le chargement à la demande
 
